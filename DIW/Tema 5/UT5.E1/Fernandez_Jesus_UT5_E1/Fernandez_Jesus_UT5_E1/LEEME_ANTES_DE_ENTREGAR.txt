@@ -1,0 +1,18 @@
+UT5.E1 - PAQUETE ACTUALIZADO
+
+Contenido:
+- web_inicial: copia original.
+- web_trabajo: versión con correcciones.
+- informe.pdf: informe actualizado con resultados y limitaciones.
+- registros: matrices actualizadas según evidencias incluidas.
+- evidencias: capturas reorganizadas por apartado.
+- CMS_Fernandez_Jesus.zip: exportación real de WordPress Playground.
+- REVISION_FINAL.md: valoración y pendientes detectados.
+
+IMPORTANTE: el paquete está mucho más completo, pero todavía no debe considerarse cerrado sin:
+1) captura WebAIM del contraste del texto corregido;
+2) evidencia clara de que la importación/restauración del ZIP CMS terminó y las páginas se ven;
+3) completar en transferencia_proyecto/README.md los archivos/vistas concretos del proyecto real;
+4) anotar la versión exacta de Firefox si se puede consultar.
+
+No se afirma certificación WCAG AA ni indexación real. No se han inventado capturas ni resultados.

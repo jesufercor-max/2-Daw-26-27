@@ -1,0 +1,10 @@
+Archivo: index.html
+Herramienta: Revisor didáctico UT5 v1
+PATRÓN PRESENTE: Idioma — atributo lang no vacío
+PATRÓN PRESENTE: Título — title no vacío; revisa si describe esta página
+PATRÓN PRESENTE: Región principal — un elemento main
+PATRÓN PRESENTE: Encabezado principal — un h1: convención de esta práctica, no regla universal de conformidad
+PATRÓN PRESENTE: Alternativas — todas las imágenes tienen alt; revisa su significado
+PATRÓN PRESENTE: Etiquetas — asociación label de controles; otros nombres accesibles requieren revisión manual
+PATRÓN PRESENTE: Descripción — meta description no vacía; es SEO, no certificado de accesibilidad
+Límites: revisión estática parcial. No certifica WCAG.

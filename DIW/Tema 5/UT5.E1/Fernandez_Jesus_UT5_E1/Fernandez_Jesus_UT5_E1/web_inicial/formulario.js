@@ -1,0 +1,1 @@
+function confirmar(){document.getElementById('estado').textContent='Todo listo.';} document.getElementById('solicitud').addEventListener('submit',function(e){e.preventDefault();confirmar();});

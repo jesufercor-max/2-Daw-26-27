@@ -1,0 +1,15 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/wp-admin/edit.php?post_type=page",
+  "login": true,
+  "siteOptions": {
+    "blogname": "Aula Abierta · UT5",
+    "blogdescription": "Laboratorio de CMS, accesibilidad y usabilidad"
+  },
+  "steps": [
+    {
+      "step": "runPHP",
+      "code": "<?php require_once '/wordpress/wp-load.php';\n$ids=[];\n$ids['Inicio']=wp_insert_post(['post_type'=>'page','post_title'=>'Inicio','post_status'=>'publish','post_content'=>base64_decode('PCEtLSB3cDpwYXJhZ3JhcGggLS0+PHA+QWN0aXZpZGFkZXMgcGFyYSBwZXJzb25hcyBhZHVsdGFzIHNpbiBleHBlcmllbmNpYSBwcmV2aWEuIENvbnN1bHRhIGxvcyB0YWxsZXJlcyB5IGFwcmVuZGUgYSB0dSByaXRtby48L3A+PCEtLSAvd3A6cGFyYWdyYXBoIC0tPg==')]);\n$ids['Talleres']=wp_insert_post(['post_type'=>'page','post_title'=>'Talleres','post_status'=>'publish','post_content'=>base64_decode('PCEtLSB3cDpoZWFkaW5nIC0tPjxoMiBjbGFzcz0id3AtYmxvY2staGVhZGluZyI+Rm90b2dyYWbDrWE8L2gyPjwhLS0gL3dwOmhlYWRpbmcgLS0+PCEtLSB3cDpwYXJhZ3JhcGggLS0+PHA+THVuZXMsIDE3OjAw4oCTMTg6MzAuIDE1IGV1cm9zIHBvciBzZXNpw7NuLiBTYWxhIDIuPC9wPjwhLS0gL3dwOnBhcmFncmFwaCAtLT48IS0tIHdwOmhlYWRpbmcgLS0+PGgyIGNsYXNzPSJ3cC1ibG9jay1oZWFkaW5nIj5Db2NpbmE8L2gyPjwhLS0gL3dwOmhlYWRpbmcgLS0+PCEtLSB3cDpwYXJhZ3JhcGggLS0+PHA+TWFydGVzLCAxNzowMOKAkzE5OjAwLiAyMCBldXJvcyBwb3Igc2VzacOzbi4gU2FsYSAyLjwvcD48IS0tIC93cDpwYXJhZ3JhcGggLS0+PCEtLSB3cDpoZWFkaW5nIC0tPjxoMiBjbGFzcz0id3AtYmxvY2staGVhZGluZyI+RGlidWpvPC9oMj48IS0tIC93cDpoZWFkaW5nIC0tPjwhLS0gd3A6cGFyYWdyYXBoIC0tPjxwPkp1ZXZlcywgMTg6MDDigJMxOTozMC4gMTIgZXVyb3MgcG9yIHNlc2nDs24uIFNhbGEgMi48L3A+PCEtLSAvd3A6cGFyYWdyYXBoIC0tPg==')]);\n$ids['Contacto']=wp_insert_post(['post_type'=>'page','post_title'=>'Contacto','post_status'=>'publish','post_content'=>base64_decode('PCEtLSB3cDpwYXJhZ3JhcGggLS0+PHA+Q2VudHJvIEF1bGEgQWJpZXJ0YS4gQ29uc3VsdGEgZGUgcHJ1ZWJhOiBhdWxhQGV4YW1wbGUuY29tLiBObyBlbnbDrWVzIGRhdG9zIHBlcnNvbmFsZXMuPC9wPjwhLS0gL3dwOnBhcmFncmFwaCAtLT4=')]);\nupdate_option('show_on_front','page');update_option('page_on_front',$ids['Inicio']);update_option('blog_public',0);\nforeach($ids as $id){$p=get_post($id);$links='<!-- wp:paragraph --><p>';foreach($ids as $name=>$target){$links.='<a href=\"'.esc_url(get_permalink($target)).'\">'.esc_html($name).'</a> · ';}$links.='</p><!-- /wp:paragraph -->';wp_update_post(['ID'=>$id,'post_content'=>$links.$p->post_content]);}\n"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+﻿Criterio WCAG;Nivel;Pagina;Metodo;Cumple no cumple no aplica no comprobado;Evidencia;Motivo o limitacion
+1.1.1 Contenido no textual;A;Inicio;Inspección HTML/visual;No cumple (inicial);I04;Imagen informativa sin alt.
+1.3.1 Información y relaciones;A;Inscripción;Inspección HTML/teclado;No cumple (inicial);I05;Campos sin label asociado.
+1.4.3 Contraste mínimo;AA;Todas;WebAIM Contrast Checker;No comprobado;Pendiente;"Medir texto normal y enlaces; umbral 4,5:1."
+1.4.10 Reajuste del texto;AA;Todas;Viewport 320 CSS px y zoom;No comprobado;Pendiente;Repetir prueba y revisar desplazamiento.
+2.1.1 Teclado;A;Inscripción;Solo teclado;No cumple (inicial);I07;El span onclick no es control nativo.
+2.4.7 Foco visible;AA;Todas;Solo teclado e inspección CSS;No cumple (inicial);I08;CSS elimina el contorno del foco.
+3.1.1 Idioma de la página;A;Todas;Inspección HTML;No cumple (inicial);I01;Falta lang en html.
+4.1.2 Nombre, función y valor;A;Inscripción;Inspección HTML/teclado;No cumple (inicial);I05, I07;Controles sin nombre accesible y acción no nativa.

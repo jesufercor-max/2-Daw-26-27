@@ -1,0 +1,7 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Página</title><link rel="stylesheet" href="estilos.css"></head><body><header><p>Aula Abierta</p><nav aria-label="Principal"><a href="index.html">Inicio</a><a href="talleres.html">Talleres</a><a href="inscripcion.html">Inscripción</a></nav></header><div class="contenido"><h1>Solicitar una plaza</h1><p>Simulación: usa datos ficticios. No enviamos ni guardamos información.</p><form id="solicitud">
+<p>Rellena los datos:</p><input id="nombre" name="nombre" placeholder="Nombre" required>
+<input id="correo" name="correo" placeholder="Correo" type="text" required>
+<select id="taller" name="taller"><option>Fotografía</option><option>Cocina</option><option>Dibujo</option></select>
+<input id="plazas" name="plazas" type="number" value="1">
+<p><span class="boton" onclick="confirmar()">OK</span></p></form><p id="estado">Todavía no has comprobado la solicitud.</p><script src="formulario.js"></script></div><footer>Proyecto didáctico. Datos ficticios. No se realiza ninguna reserva.</footer></body></html>

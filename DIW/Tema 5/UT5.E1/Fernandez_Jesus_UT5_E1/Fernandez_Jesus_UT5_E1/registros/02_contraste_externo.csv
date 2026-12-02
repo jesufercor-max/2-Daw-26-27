@@ -1,0 +1,3 @@
+﻿ID;Pagina elemento;Texto HEX;Fondo HEX;Tamano y peso;Ratio;Umbral;Herramienta externa;Evidencia antes;Cambio;Evidencia despues
+X01;Texto general inicial;#AAAAAA;#FFFFFF;Texto normal;2,32:1;4,5:1;WebAIM Contrast Checker;09_webaim_texto.png;Sustituir por texto oscuro con contraste suficiente;Pendiente: falta captura de contraste corregido
+X02;Color verde elegido;#2EC27E;#FFFFFF;Texto normal / color de marca;2,30:1;4,5:1;WebAIM Contrast Checker;08_contraste_local_enlaces.png y 10_webaim_enlaces.png;"Mantener #2EC27E como color de marca en fondos/detalles; no usar como texto normal sobre blanco";Pendiente: falta captura de contraste corregido
